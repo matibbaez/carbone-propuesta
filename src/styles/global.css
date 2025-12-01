@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  /* PALETA CARBONE (Hunter Green & Gold) */
+  --color-brand-dark: #022c22; /* Emerald 950 - Verde muy oscuro */
+  --color-brand-primary: #064e3b; /* Emerald 900 */
+  --color-brand-light: #ecfdf5; /* Emerald 50 - Fondo suave */
+  
+  --color-accent: #d97706; /* Amber 600 - Dorado fuerte */
+  --color-accent-light: #f59e0b; /* Amber 500 */
+  
+  --color-text-main: #1e293b;
+}
